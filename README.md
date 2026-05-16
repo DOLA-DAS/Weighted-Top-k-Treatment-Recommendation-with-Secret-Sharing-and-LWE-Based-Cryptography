@@ -1,1 +1,3 @@
 # Weighted-Top-k-Treatment-Recommendation-with-Secret-Sharing-and-LWE-Based-Cryptography
+
+A hybrid treatment recommendation framework system that integrates Additive Secret Sharing method and Lattice-based Post-Quantum Cryptosystem. At firts the data is divided as shares and the shares are then encrypted by LWE cryptography. Based on Patients query as symptoms, related dataset to symptoms are retrieved and decrypted as well as reconstructed. Finally, a scoring is conducted according to the patients' requirement and final Top-k analysis is deployed to serve to the patient. Here, a synthetic is used.
